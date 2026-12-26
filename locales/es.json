@@ -1,0 +1,14 @@
+{
+  "lights": "Luces",
+  "siren": "Sirena",
+  "tone": "Tono",
+  "horn": "Bocina de aire",
+  "on": "Sí",
+  "off": "No",
+  "tone_wail": "Lento",
+  "tone_yelp": "Rápido",
+  "tone_warning": "Aviso",
+  "key_lights": "Encender/apagar luces de emergencia",
+  "key_siren": "Encender/apagar sirena",
+  "key_tone": "Siguiente tono de sirena"
+}

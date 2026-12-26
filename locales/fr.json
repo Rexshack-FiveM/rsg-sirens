@@ -1,0 +1,14 @@
+{
+  "lights": "Gyrophare",
+  "siren": "Sirène",
+  "tone": "Son",
+  "horn": "Corne à air",
+  "on": "Oui",
+  "off": "Non",
+  "tone_wail": "Lent",
+  "tone_yelp": "Rapide",
+  "tone_warning": "Alerte",
+  "key_lights": "Gyrophare marche/arrêt",
+  "key_siren": "Sirène marche/arrêt",
+  "key_tone": "Son de sirène suivant"
+}

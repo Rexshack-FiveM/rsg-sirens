@@ -1,0 +1,14 @@
+{
+  "lights": "Girofar",
+  "siren": "Sirenă",
+  "tone": "Ton",
+  "horn": "Claxon pneumatic",
+  "on": "Pornit",
+  "off": "Oprit",
+  "tone_wail": "Lent",
+  "tone_yelp": "Rapid",
+  "tone_warning": "Avertizare",
+  "key_lights": "Girofar pornit/oprit",
+  "key_siren": "Sirenă pornită/oprită",
+  "key_tone": "Următorul ton de sirenă"
+}

@@ -1,0 +1,14 @@
+{
+  "lights": "Blaulicht",
+  "siren": "Sirene",
+  "tone": "Ton",
+  "horn": "Drucklufthorn",
+  "on": "An",
+  "off": "Aus",
+  "tone_wail": "Heulton",
+  "tone_yelp": "Schneller Ton",
+  "tone_warning": "Warnton",
+  "key_lights": "Blaulicht an/aus",
+  "key_siren": "Sirene an/aus",
+  "key_tone": "Nächster Sirenenton"
+}

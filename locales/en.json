@@ -1,0 +1,14 @@
+{
+  "lights": "Lights",
+  "siren": "Siren",
+  "tone": "Tone",
+  "horn": "Air horn",
+  "on": "On",
+  "off": "Off",
+  "tone_wail": "Wail",
+  "tone_yelp": "Yelp",
+  "tone_warning": "Warning",
+  "key_lights": "Emergency lights on/off",
+  "key_siren": "Siren on/off",
+  "key_tone": "Next siren tone"
+}

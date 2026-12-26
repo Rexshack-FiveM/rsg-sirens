@@ -1,0 +1,14 @@
+{
+  "lights": "警告灯",
+  "siren": "サイレン",
+  "tone": "音色",
+  "horn": "エアホーン",
+  "on": "オン",
+  "off": "オフ",
+  "tone_wail": "ウェイル",
+  "tone_yelp": "イェルプ",
+  "tone_warning": "警告音",
+  "key_lights": "警告灯のオン/オフ",
+  "key_siren": "サイレンのオン/オフ",
+  "key_tone": "次のサイレン音"
+}

@@ -1,0 +1,14 @@
+{
+  "lights": "Giroflex",
+  "siren": "Sirene",
+  "tone": "Tom",
+  "horn": "Buzina a ar",
+  "on": "Sim",
+  "off": "Não",
+  "tone_wail": "Lento",
+  "tone_yelp": "Rápido",
+  "tone_warning": "Alerta",
+  "key_lights": "Ligar/desligar giroflex",
+  "key_siren": "Ligar/desligar sirene",
+  "key_tone": "Próximo tom da sirene"
+}

@@ -1,0 +1,14 @@
+{
+  "lights": "Zwaailicht",
+  "siren": "Sirene",
+  "tone": "Toon",
+  "horn": "Luchthoorn",
+  "on": "Aan",
+  "off": "Uit",
+  "tone_wail": "Langzaam",
+  "tone_yelp": "Snel",
+  "tone_warning": "Waarschuwing",
+  "key_lights": "Zwaailicht aan/uit",
+  "key_siren": "Sirene aan/uit",
+  "key_tone": "Volgende sirenetoon"
+}

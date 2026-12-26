@@ -1,0 +1,14 @@
+{
+  "lights": "Światła",
+  "siren": "Syrena",
+  "tone": "Ton",
+  "horn": "Klakson pneumatyczny",
+  "on": "Wł.",
+  "off": "Wył.",
+  "tone_wail": "Wolny",
+  "tone_yelp": "Szybki",
+  "tone_warning": "Ostrzeżenie",
+  "key_lights": "Światła alarmowe wł./wył.",
+  "key_siren": "Syrena wł./wył.",
+  "key_tone": "Następny ton syreny"
+}
