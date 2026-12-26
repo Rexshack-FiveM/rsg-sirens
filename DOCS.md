@@ -49,6 +49,7 @@ The client only names what to switch. The server takes the vehicle the player re
 ## Check in game
 - Every tone and the air horn, in each vehicle. The fire truck, unmarked cruiser and police bike have their own sounds.
 - The Ignus Pursuit (`polignus`): it is too new for the vehicle data that was used, so its lights are not confirmed.
+- The Terminus Patrol, Outreach Faction, Caracara Pursuit and Coquette D10 Pursuit (`polterminus`, `polfaction2`, `polcaracara`, `polcoquette4`), added in 1.0.1.
 - Lights only: no siren sound for the driver and for a second player.
 - Lights stay on after getting out.
 - The place of the panel above the dashboard.

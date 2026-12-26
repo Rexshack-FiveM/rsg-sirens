@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 name 'rsg-sirens'
 author 'RexShack'
-version '1.0.0'
+version '1.0.1'
 repository 'https://github.com/Rexshack-FiveM/rsg-sirens'
 description 'RSG siren control for FiveM for GTA V Enhanced: emergency lights without the siren, siren tones and an air horn, the same for every player'
 shared_scripts { '@rsg-core/shared/locale.lua', 'shared/config.lua' }

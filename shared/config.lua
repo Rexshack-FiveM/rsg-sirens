@@ -66,6 +66,7 @@ Config.Sets = {
 Config.Vehicles = {
     police = 'police', police2 = 'police', police3 = 'police', police5 = 'police', polbuffalo = 'police', polbuffalo6 = 'police',
     polignus = 'police', polgauntlet = 'police', policet = 'police', sheriff = 'police', sheriff2 = 'police', pranger = 'police',
+    polterminus = 'police', polfaction2 = 'police', polcaracara = 'police', polcoquette4 = 'police',
     riot = 'police', police4 = 'unmarked', fbi = 'unmarked', fbi2 = 'unmarked', policeb = 'bike',
     ambulance = 'ambulance', lguard = 'ambulance', firetruk = 'fire',
 }
