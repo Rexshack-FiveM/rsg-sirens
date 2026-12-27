@@ -33,7 +33,7 @@ While the page is open, only the member of staff sees the new values. Closing wi
 | `SirenWithoutDriver` | `true`: the siren goes on when the driver gets out |
 | `HornSeconds` | Longest air horn |
 | `Range` | Metres from which a siren is played |
-| `Panel`, `PanelPosition` | The panel, and `bottom`, `top`, `left` or `right` |
+| `Panel`, `PanelPosition` | The panel, and `bottom`, `top`, `left` or `right`. It moves to the nearest place that is clear of the parts of rsg-hud |
 | `Brightness` | Command, permission, starting values, limits, and reach, distance, number of vehicles and rhythm of the extra light |
 | `AutoDatabase` | Create the table on start |
 | `LogBrightness` | Discord log of brightness changes |
@@ -51,6 +51,7 @@ While the page is open, only the member of staff sees the new values. Closing wi
 | `/sirenbrightness` | none, staff only |
 
 ## Other resources
+- **rsg-hud (1.4.0 or newer):** tells the panel where its parts are, so the panel stays clear of them after a change in the HUD editor, at any screen size and with any dashboard style. Without it the panel keeps a fixed place above the default dashboard.
 - **rsg-police, rsg-medic, rsg-firefighter:** nothing to set up. Being on duty is not needed, only the working job.
 - The AI ambulance of rsg-medic and vehicles of the game's own police are left alone.
 - A script can read `Entity(vehicle).state.rsg_siren` to see whether lights or siren are on.
@@ -64,8 +65,7 @@ The client only names what to switch. The server takes the vehicle the player re
 - The Terminus Patrol, Outreach Faction, Caracara Pursuit and Coquette D10 Pursuit (`polterminus`, `polfaction2`, `polcaracara`, `polcoquette4`), added in 1.0.1.
 - Lights only: no siren sound for the driver and for a second player.
 - Lights stay on after getting out.
-- The place of the panel above the dashboard.
-
+- The place of the panel above the dashboard, also after moving the dashboard in `/hudsettings`.
 - `/sirenbrightness`: how far the lamps and the extra light have to go up to look right, by day and at night, and whether other lamps change with them.
 
 ## Discord log

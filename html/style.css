@@ -3,11 +3,12 @@
 body{font:1.15vh 'Inter','Segoe UI',system-ui,Arial,sans-serif;color:#fff;background:transparent;overflow:hidden;user-select:none}
 [hidden]{display:none!important}
 #panel{position:absolute;display:flex;gap:.5vh;padding:.5vh;background:var(--bg);border-radius:.9vh}
-#panel.bottom{left:50%;bottom:23vh;transform:translateX(-50%)}
-#panel.top{left:50%;top:9vh;transform:translateX(-50%)}
-#panel.left,#panel.right{flex-direction:column;top:62vh}
+/* starting places, clear of the default rsg-hud, rsg-anpr (its px height at the top) and job panels; app.js moves it off any part of the HUD */
+#panel.bottom{left:50%;bottom:27vh;transform:translateX(-50%)}
+#panel.top{left:50%;top:calc(max(84px,7.8vh) + 200px);transform:translateX(-50%)}
+#panel.left,#panel.right{flex-direction:column;bottom:24vh}
 #panel.left{left:2vh}
-#panel.right{right:2vh}
+#panel.right{right:290px} /* beside the job panels, which are 250px wide */
 .part{min-width:9vh;padding:.5vh .9vh;border-radius:.6vh;border:1px solid var(--line)}
 .part span{display:flex;justify-content:space-between;gap:.8vh;color:var(--muted)}
 .part kbd{font:inherit;font-weight:700;color:#fff;border:1px solid #5b6475;border-radius:.4vh;padding:0 .5vh}

@@ -15,13 +15,39 @@ function h(tag, props, ...kids) {
 
 window.addEventListener('message', ({ data }) => {
   if (data?.kind === 'bright') return brightness(data)
+  if (data?.kind === 'areas') {
+    areas = Object.values(data.areas || {})
+    return place()
+  }
   if (!data || typeof data.visible !== 'boolean') return
   panel.hidden = !data.visible
   if (!data.visible) return
   panel.className = ['bottom', 'top', 'left', 'right'].includes(data.position) ? data.position : 'bottom'
   panel.replaceChildren(...data.parts.map(p => h('div', { class: p.on ? 'part on' : 'part' },
     h('span', {}, p.label, p.key && h('kbd', { text: p.key })), h('b', { text: p.value }))))
+  place()
 })
+window.addEventListener('resize', place)
+
+// Keeps the panel off the parts of rsg-hud: 'bottom' and 'top' go up or down, 'left' and 'right' go sideways, to the nearest free place.
+let areas = [] // left, top, right, bottom, as fractions of the screen
+function place() {
+  if (panel.hidden) return
+  const upright = panel.className === 'left' || panel.className === 'right'
+  const shift = d => `translate(${upright ? `${d}px, 0` : `-50%, ${d}px`})`
+  panel.style.transform = shift(0)
+  const box = panel.getBoundingClientRect(), gap = innerHeight * 0.008
+  const boxes = areas.map(([l, t, r, b]) => ({ l: l * innerWidth - gap, t: t * innerHeight - gap, r: r * innerWidth + gap, b: b * innerHeight + gap }))
+  const [near, far, size] = upright ? ['left', 'right', innerWidth] : ['top', 'bottom', innerHeight]
+  const free = d => {
+    if (box[near] + d < 0 || box[far] + d > size) return false
+    const x = upright ? d : 0, y = upright ? 0 : d
+    return !boxes.some(a => box.left + x < a.r - 0.5 && box.right + x > a.l + 0.5 && box.top + y < a.b - 0.5 && box.bottom + y > a.t + 0.5)
+  }
+  const [low, high] = upright ? ['l', 'r'] : ['t', 'b']
+  const best = [0, ...boxes.flatMap(a => [a[low] - box[far], a[high] - box[near]])].filter(free).sort((a, b) => Math.abs(a) - Math.abs(b))[0]
+  if (best) panel.style.transform = shift(best)
+}
 // ---- the brightness page
 const page = document.getElementById('bright')
 const post = (name, body = {}) => fetch(`https://${GetParentResourceName()}/${name}`, { method: 'POST', body: JSON.stringify(body) }).catch(() => {})

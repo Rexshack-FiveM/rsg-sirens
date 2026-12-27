@@ -86,7 +86,21 @@ CreateThread(function()
         Wait(mine and 100 or 500)
     end
 end)
-RegisterNUICallback('ready', function(_, cb) shown = nil cb({}) end)
+
+-- Where rsg-hud draws its parts right now, so the panel stays clear of them wherever the player puts them.
+local function sendAreas(areas) SendNUIMessage({ kind = 'areas', areas = areas or {} }) end
+local function fetchAreas()
+    local ok, areas = pcall(function() return exports['rsg-hud']:GetAreas() end)
+    sendAreas(ok and areas)
+end
+AddEventHandler('rsg-hud:client:areas', sendAreas)
+AddEventHandler('onClientResourceStop', function(res) if res == 'rsg-hud' then sendAreas() end end)
+
+RegisterNUICallback('ready', function(_, cb)
+    shown = nil
+    fetchAreas()
+    cb({})
+end)
 
 ---------------------------------------------------------------- the horn key
 local function drive(veh)

@@ -14,7 +14,7 @@ Drive a police car, ambulance or fire truck while police, medic or firefighter i
 | **.** (period) | Next siren tone. With the siren off, this picks the tone it will start with |
 | **E** (hold) | Air horn, also over the siren |
 
-A small panel shows what is on. Change the first three keys in the game's settings under Key Bindings > FiveM. The air horn is always the horn key of the game.
+A small panel shows what is on. It sits above the dashboard of rsg-hud and stays clear of it when players move or resize their HUD (rsg-hud 1.4.0 or newer). Change the first three keys in the game's settings under Key Bindings > FiveM. The air horn is always the horn key of the game.
 
 **With a controller:** tap the horn (left stick) for lights and siren together, hold it for the air horn.
 
