@@ -10,5 +10,17 @@
   "tone_warning": "Warnton",
   "key_lights": "Blaulicht an/aus",
   "key_siren": "Sirene an/aus",
-  "key_tone": "Nächster Sirenenton"
+  "key_tone": "Nächster Sirenenton",
+  "bright_title": "Helligkeit der Einsatzlichter",
+  "bright_lamps": "Leuchten",
+  "bright_lamps_help": "Wie hell die Leuchten selbst aussehen. 100 % ist normal.",
+  "bright_ground": "Licht auf die Umgebung",
+  "bright_ground_help": "Zusätzliches Licht auf Straße und Gebäuden. 0 % ist nur das Licht des Spiels.",
+  "bright_note": "Schalte das Blaulicht eines Einsatzfahrzeugs in der Nähe ein, um die Änderung zu sehen. Andere Spieler sehen sie nach dem Speichern.",
+  "bright_save": "Speichern",
+  "bright_default": "Standard",
+  "bright_close": "Schließen",
+  "bright_saved": "Helligkeit für alle gespeichert.",
+  "bright_denied": "Dafür hast du keine Berechtigung.",
+  "bright_failed": "Das hat nicht geklappt. Versuche es noch einmal."
 }

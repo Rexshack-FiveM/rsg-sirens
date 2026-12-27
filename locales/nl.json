@@ -10,5 +10,17 @@
   "tone_warning": "Waarschuwing",
   "key_lights": "Zwaailicht aan/uit",
   "key_siren": "Sirene aan/uit",
-  "key_tone": "Volgende sirenetoon"
+  "key_tone": "Volgende sirenetoon",
+  "bright_title": "Helderheid van de zwaailichten",
+  "bright_lamps": "Lampen",
+  "bright_lamps_help": "Hoe fel de lampen zelf eruitzien. 100% is normaal.",
+  "bright_ground": "Licht op de omgeving",
+  "bright_ground_help": "Extra licht op de weg en gebouwen. 0% is alleen het licht van het spel.",
+  "bright_note": "Zet de zwaailichten van een hulpvoertuig in de buurt aan om de verandering te zien. Andere spelers zien het nadat je opslaat.",
+  "bright_save": "Opslaan",
+  "bright_default": "Standaard",
+  "bright_close": "Sluiten",
+  "bright_saved": "Helderheid voor iedereen opgeslagen.",
+  "bright_denied": "Je hebt hier geen toestemming voor.",
+  "bright_failed": "Dat is niet gelukt. Probeer het opnieuw."
 }

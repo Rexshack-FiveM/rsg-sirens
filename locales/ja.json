@@ -10,5 +10,17 @@
   "tone_warning": "警告音",
   "key_lights": "警告灯のオン/オフ",
   "key_siren": "サイレンのオン/オフ",
-  "key_tone": "次のサイレン音"
+  "key_tone": "次のサイレン音",
+  "bright_title": "警告灯の明るさ",
+  "bright_lamps": "ランプ",
+  "bright_lamps_help": "ランプ自体の明るさです。100%が通常です。",
+  "bright_ground": "周囲を照らす光",
+  "bright_ground_help": "道路や建物に当たる追加の光です。0%はゲーム本来の光だけです。",
+  "bright_note": "近くの緊急車両の警告灯をつけると変化を確認できます。他のプレイヤーには保存後に反映されます。",
+  "bright_save": "保存",
+  "bright_default": "初期値",
+  "bright_close": "閉じる",
+  "bright_saved": "全員の明るさを保存しました。",
+  "bright_denied": "権限がありません。",
+  "bright_failed": "うまくいきませんでした。もう一度お試しください。"
 }

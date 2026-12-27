@@ -10,5 +10,17 @@
   "tone_warning": "Alerta",
   "key_lights": "Ligar/desligar giroflex",
   "key_siren": "Ligar/desligar sirene",
-  "key_tone": "Próximo tom da sirene"
+  "key_tone": "Próximo tom da sirene",
+  "bright_title": "Brilho das luzes de emergência",
+  "bright_lamps": "Luzes",
+  "bright_lamps_help": "O brilho das próprias luzes. 100% é o normal.",
+  "bright_ground": "Luz no ambiente",
+  "bright_ground_help": "Luz extra na rua e nos prédios. 0% é só a luz do jogo.",
+  "bright_note": "Ligue o giroflex de um veículo de emergência próximo para ver a mudança. Os outros jogadores veem depois que você salvar.",
+  "bright_save": "Salvar",
+  "bright_default": "Padrão",
+  "bright_close": "Fechar",
+  "bright_saved": "Brilho salvo para todos.",
+  "bright_denied": "Você não tem permissão para isso.",
+  "bright_failed": "Não funcionou. Tente de novo."
 }

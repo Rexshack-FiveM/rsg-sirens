@@ -10,5 +10,17 @@
   "tone_warning": "Aviso",
   "key_lights": "Encender/apagar luces de emergencia",
   "key_siren": "Encender/apagar sirena",
-  "key_tone": "Siguiente tono de sirena"
+  "key_tone": "Siguiente tono de sirena",
+  "bright_title": "Brillo de las luces de emergencia",
+  "bright_lamps": "Luces",
+  "bright_lamps_help": "Cuánto brillan las propias luces. 100 % es lo normal.",
+  "bright_ground": "Luz sobre el entorno",
+  "bright_ground_help": "Luz adicional sobre la calle y los edificios. 0 % es solo la luz del juego.",
+  "bright_note": "Enciende las luces de un vehículo de emergencia cercano para ver el cambio. Los demás jugadores lo ven cuando guardas.",
+  "bright_save": "Guardar",
+  "bright_default": "Predeterminado",
+  "bright_close": "Cerrar",
+  "bright_saved": "Brillo guardado para todos.",
+  "bright_denied": "No tienes permiso para esto.",
+  "bright_failed": "No ha funcionado. Inténtalo de nuevo."
 }

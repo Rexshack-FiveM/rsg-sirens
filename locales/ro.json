@@ -10,5 +10,17 @@
   "tone_warning": "Avertizare",
   "key_lights": "Girofar pornit/oprit",
   "key_siren": "Sirenă pornită/oprită",
-  "key_tone": "Următorul ton de sirenă"
+  "key_tone": "Următorul ton de sirenă",
+  "bright_title": "Luminozitatea girofarurilor",
+  "bright_lamps": "Lămpi",
+  "bright_lamps_help": "Cât de tare strălucesc lămpile. 100% este normal.",
+  "bright_ground": "Lumina din jur",
+  "bright_ground_help": "Lumină suplimentară pe drum și pe clădiri. 0% înseamnă doar lumina jocului.",
+  "bright_note": "Pornește girofarul unui vehicul de urgență din apropiere ca să vezi schimbarea. Ceilalți jucători o văd după ce salvezi.",
+  "bright_save": "Salvează",
+  "bright_default": "Implicit",
+  "bright_close": "Închide",
+  "bright_saved": "Luminozitatea a fost salvată pentru toți.",
+  "bright_denied": "Nu ai permisiunea pentru asta.",
+  "bright_failed": "Nu a mers. Încearcă din nou."
 }

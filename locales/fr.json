@@ -10,5 +10,17 @@
   "tone_warning": "Alerte",
   "key_lights": "Gyrophare marche/arrêt",
   "key_siren": "Sirène marche/arrêt",
-  "key_tone": "Son de sirène suivant"
+  "key_tone": "Son de sirène suivant",
+  "bright_title": "Luminosité des gyrophares",
+  "bright_lamps": "Feux",
+  "bright_lamps_help": "La luminosité des feux eux-mêmes. 100 % est la valeur normale.",
+  "bright_ground": "Lumière sur les environs",
+  "bright_ground_help": "Lumière supplémentaire sur la route et les bâtiments. 0 % : seulement la lumière du jeu.",
+  "bright_note": "Allumez le gyrophare d'un véhicule d'urgence proche pour voir le changement. Les autres joueurs le voient après l'enregistrement.",
+  "bright_save": "Enregistrer",
+  "bright_default": "Par défaut",
+  "bright_close": "Fermer",
+  "bright_saved": "Luminosité enregistrée pour tout le monde.",
+  "bright_denied": "Vous n'avez pas la permission.",
+  "bright_failed": "Cela n'a pas marché. Réessayez."
 }

@@ -18,9 +18,26 @@ Config.Range = 350.0         -- metres from which a player's game plays a siren
 Config.Panel = true               -- shows lights, siren and tone to the driver
 Config.PanelPosition = 'bottom'   -- 'bottom' (above the dashboard of rsg-hud), 'top', 'left' or 'right'
 
--- Sets of sounds of the game. label: the text tone_<label> in the locales.
+-- Brightness of the emergency lights, set in game by staff (saved in the database, the same for everybody).
+Config.Brightness = {
+    command = 'sirenbrightness', -- opens the page
+    ace = 'rsg.admin',           -- permission
+    lamps = 100,                 -- percent, until staff saves something: how bright the lamps look. 100 is the game's own brightness
+    lampsMin = 10, lampsMax = 1000,
+    ground = 0,                  -- percent, until staff saves something: extra light thrown on the road and buildings. 0 is only the game's own
+    intensity = 10.0,            -- strength of the extra light at 100 percent
+    range = 25.0,                -- metres the extra light reaches
+    distance = 100.0,            -- metres from which a player's game draws it ...
+    vehicles = 6,                -- ... for this many vehicles, the nearest first
+    flash = 250,                 -- ms the extra light stays on one side before it changes to the other
+}
+Config.AutoDatabase = true       -- create the table on start (false: import sql/rsg-sirens.sql yourself)
+Config.LogBrightness = true      -- Discord log (rsg-core webhook channel "sirens")
+
+-- Sets of sounds of the game. label: the text tone_<label> in the locales. colours: the extra light, left and right (red, green, blue).
 Config.Sets = {
     police = {
+        colours = { { 255, 0, 0 }, { 0, 40, 255 } },
         horn = 'SIRENS_AIRHORN',
         tones = {
             { label = 'wail', sound = 'VEHICLES_HORNS_SIREN_1' },
@@ -29,6 +46,7 @@ Config.Sets = {
         },
     },
     unmarked = {
+        colours = { { 255, 0, 0 }, { 0, 40, 255 } },
         horn = 'SIRENS_AIRHORN',
         tones = {
             { label = 'wail', sound = 'RESIDENT_VEHICLES_SIREN_WAIL_02' },
@@ -37,6 +55,7 @@ Config.Sets = {
         },
     },
     bike = {
+        colours = { { 255, 0, 0 }, { 0, 40, 255 } },
         horn = 'SIRENS_AIRHORN',
         tones = {
             { label = 'wail', sound = 'RESIDENT_VEHICLES_SIREN_WAIL_03' },
@@ -45,6 +64,7 @@ Config.Sets = {
         },
     },
     ambulance = {
+        colours = { { 255, 0, 0 }, { 255, 255, 255 } },
         horn = 'SIRENS_AIRHORN',
         tones = {
             { label = 'wail', sound = 'VEHICLES_HORNS_SIREN_1' },
@@ -53,6 +73,7 @@ Config.Sets = {
         },
     },
     fire = {
+        colours = { { 255, 0, 0 }, { 255, 255, 255 } },
         horn = 'VEHICLES_HORNS_FIRETRUCK_WARNING',
         tones = {
             { label = 'wail', sound = 'RESIDENT_VEHICLES_SIREN_FIRETRUCK_WAIL_01' },

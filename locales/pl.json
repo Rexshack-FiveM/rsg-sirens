@@ -10,5 +10,17 @@
   "tone_warning": "Ostrzeżenie",
   "key_lights": "Światła alarmowe wł./wył.",
   "key_siren": "Syrena wł./wył.",
-  "key_tone": "Następny ton syreny"
+  "key_tone": "Następny ton syreny",
+  "bright_title": "Jasność świateł alarmowych",
+  "bright_lamps": "Lampy",
+  "bright_lamps_help": "Jak jasno wyglądają same lampy. 100% to normalna jasność.",
+  "bright_ground": "Światło na otoczeniu",
+  "bright_ground_help": "Dodatkowe światło na drodze i budynkach. 0% to tylko światło gry.",
+  "bright_note": "Włącz światła pobliskiego pojazdu uprzywilejowanego, aby zobaczyć zmianę. Inni gracze zobaczą ją po zapisaniu.",
+  "bright_save": "Zapisz",
+  "bright_default": "Domyślne",
+  "bright_close": "Zamknij",
+  "bright_saved": "Zapisano jasność dla wszystkich.",
+  "bright_denied": "Nie masz do tego uprawnień.",
+  "bright_failed": "Nie udało się. Spróbuj ponownie."
 }

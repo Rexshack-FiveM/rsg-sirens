@@ -10,5 +10,17 @@
   "tone_warning": "Warning",
   "key_lights": "Emergency lights on/off",
   "key_siren": "Siren on/off",
-  "key_tone": "Next siren tone"
+  "key_tone": "Next siren tone",
+  "bright_title": "Emergency light brightness",
+  "bright_lamps": "Lamps",
+  "bright_lamps_help": "How bright the lamps themselves look. 100% is normal.",
+  "bright_ground": "Light on the surroundings",
+  "bright_ground_help": "Extra light on the road and buildings. 0% is only the game's own light.",
+  "bright_note": "Switch on the lights of an emergency vehicle nearby to see the change. Other players see it after you save.",
+  "bright_save": "Save",
+  "bright_default": "Default",
+  "bright_close": "Close",
+  "bright_saved": "Brightness saved for everybody.",
+  "bright_denied": "You do not have permission for this.",
+  "bright_failed": "That did not work. Try again."
 }
